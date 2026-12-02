@@ -2,7 +2,7 @@
 // Constraints keep upstream upgrades possible and do not ship these tools in the APK.
 buildscript {
     dependencies {
-        classpath(platform("io.netty:netty-bom:4.1.141.Final"))
+        classpath(platform("io.netty:netty-bom:4.2.21.Final"))
         constraints {
             add("classpath", "com.google.guava:guava:33.8.0-jre") {
                 because("Use a patched build-tool dependency; see SECURITY.md")
@@ -42,9 +42,9 @@ buildscript {
 }
 
 plugins {
-    id("com.android.application") version "9.5.1" apply false
-    id("com.android.library") version "9.5.1" apply false
-    id("com.android.kotlin.multiplatform.library") version "9.5.1" apply false
+    id("com.android.application") version "9.5.3" apply false
+    id("com.android.library") version "9.5.3" apply false
+    id("com.android.kotlin.multiplatform.library") version "9.5.3" apply false
     id("org.jetbrains.kotlin.multiplatform") version "2.4.21" apply false
     id("org.jetbrains.kotlin.plugin.serialization") version "2.4.21" apply false
     id("org.jetbrains.kotlin.plugin.compose") version "2.4.21" apply false
