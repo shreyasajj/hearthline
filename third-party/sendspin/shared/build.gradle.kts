@@ -24,9 +24,9 @@ kotlin {
         commonMain.dependencies {
             implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
             implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
-            implementation("io.ktor:ktor-client-core:3.6.1")
-            implementation("io.ktor:ktor-client-websockets:3.6.1")
-            listOf("io.ktor:ktor-server-cio:3.6.1", "io.ktor:ktor-server-websockets:3.6.1").forEach {
+            implementation("io.ktor:ktor-client-core:3.6.2")
+            implementation("io.ktor:ktor-client-websockets:3.6.2")
+            listOf("io.ktor:ktor-server-cio:3.6.2", "io.ktor:ktor-server-websockets:3.6.2").forEach {
                 implementation(it) {
                     exclude(group = "org.jetbrains.kotlin", module = "kotlin-reflect")
                     exclude(group = "org.fusesource.jansi", module = "jansi")
@@ -37,8 +37,8 @@ kotlin {
             implementation(kotlin("test"))
             implementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
         }
-        androidMain.dependencies { implementation("io.ktor:ktor-client-okhttp:3.6.1") }
-        jvmMain.dependencies { implementation("io.ktor:ktor-client-okhttp:3.6.1") }
+        androidMain.dependencies { implementation("io.ktor:ktor-client-okhttp:3.6.2") }
+        jvmMain.dependencies { implementation("io.ktor:ktor-client-okhttp:3.6.2") }
         jvmTest.dependencies { implementation(kotlin("test-junit")) }
         getByName("androidHostTest").dependencies {
             implementation(kotlin("test-junit"))
