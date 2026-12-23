@@ -15,6 +15,14 @@ updates:
         patterns: ['org.jetbrains.kotlinx:kotlinx-coroutines-*']
       android-gradle:
         patterns: ['com.android.*']
+    # CodeQL 2.27.6 cannot analyse Kotlin 2.4.30 or newer, and its java-kotlin check is required.
+    # Remove these entries once CodeQL supports the current Kotlin release:
+    # https://codeql.github.com/docs/codeql-overview/supported-languages-and-frameworks/
+    ignore:
+      - dependency-name: 'org.jetbrains.kotlin.*'
+        versions: ['>= 2.4.30']
+      - dependency-name: 'org.jetbrains.kotlin:*'
+        versions: ['>= 2.4.30']
   - package-ecosystem: github-actions
     directory: /
     schedule:
