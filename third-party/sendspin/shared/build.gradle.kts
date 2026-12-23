@@ -42,7 +42,7 @@ kotlin {
         jvmTest.dependencies { implementation(kotlin("test-junit")) }
         getByName("androidHostTest").dependencies {
             implementation(kotlin("test-junit"))
-            implementation("io.mockk:mockk:1.14.12")
+            implementation("io.mockk:mockk:1.14.13")
         }
     }
     compilerOptions { freeCompilerArgs.add("-Xexpect-actual-classes") }
