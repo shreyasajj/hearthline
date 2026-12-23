@@ -16,7 +16,7 @@ Read [HEARTHLINE-SETUP.md](HEARTHLINE-SETUP.md) for installation, pairing, migra
 
 `install/Hearthline-preview.apk` uses the existing separate preview ID `dev.pixelhome.templates`. `install/Hearthline-debug.apk` uses `dev.pixelhome` and replaces an installation with the same package/signing key. Both are development builds, signed with the local Android debug certificate, not production release artifacts. Do not clear an existing app's data to test this fork without saving any settings you want to keep.
 
-Build with JDK 17, Android SDK 37 and Build Tools 36.0.0:
+Build with JDK 17, Android SDK 37.1 and Build Tools 36.0.0:
 
 ```sh
 ./gradlew :app:testDebugUnitTest :app:assembleDebug :app:lintDebug -PpixelHomeTestId=dev.pixelhome.templates

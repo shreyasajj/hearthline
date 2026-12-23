@@ -6,7 +6,7 @@ plugins {
 kotlin {
     android {
         namespace = "com.sendspindroid.shared"
-        compileSdk = 37
+        compileSdk { version = release(37) { minorApiLevel = 1 } }
         minSdk = 31
         withHostTest {}
         compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) }
